@@ -12,3 +12,5 @@ Here, you can see specific tutorials for its various features. Whilst it has the
 ---
 
 There are already thousands of people using `ExceptionHandler` to improve their Rails applications in production. This gem is one of the most user-friendly and well designed, adhering to Rails conventions.
+
+This will give your application the edge in the ever-evolving world of SAAS. Standard Rails "exception" pages in production are dire. Even Rails 5 did not improve things - only ExceptionHandler can change your Rails error pages in production.
