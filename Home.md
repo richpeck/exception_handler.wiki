@@ -23,4 +23,8 @@ All you need is to install the gem (fully supported by RubyGems) and let it run.
 
 EH currently ships with two types of exception page; `4xx` & `5xx`.
 
-These are the only [error pages](http://guides.rubyonrails.org/layouts_and_rendering.html#the-status-option) worth considering in a production app. Custom exceptions will come in `0.7.0`.
+These are the only [error pages](http://guides.rubyonrails.org/layouts_and_rendering.html#the-status-option) worth considering in a production app. Custom exceptions will come in `0.7.0`. The current feature set is the following: ActiveRecord database saving, ActionMailer email, 
+
+![Exception Handler 0.6.5](raw/master/readme/main/version.png)
+
+The current stable of `ExceptionHandler` is **`0.6.5`**. This includes significant streamlining and several small feature updates / includes. More importantly, it's 100% **fully compatible with Sprockets 4+** (`manifest.js`).
