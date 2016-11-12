@@ -21,7 +21,7 @@ All you need is to install the gem (fully supported by [`RubyGems`](http://rubyg
 
 | ![](raw/master/readme/main/branded/1.jpg)|![](raw/master/readme/main/branded/2.jpg)|
 | ------------- | ------------- |
-| 4xx Pages  | 5xx Pages |
+| **4xx Pages**  | **5xx Pages** |
 
 EH currently ships with two types of exception page; `4xx` & `5xx`.
 
