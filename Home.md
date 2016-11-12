@@ -1,9 +1,9 @@
-![Exception Handler 0.6.5](raw/master/readme/main/title.jpg)
+![Exception Handler 0.6.5](raw/master/readme/title.jpg)
 
 <p align="center">
-  <img src="raw/master/readme/main/check.png" height="22" title="New Controller" align="absmiddle" />&nbsp; <strong>EPIC Controller Code</strong> &nbsp;
-  <img src="raw/master/readme/main/check.png" height="22" title="New Middleware" align="absmiddle" />&nbsp; <strong>Middleware Powered (No Overhead)</strong> &nbsp;
-  <img src="raw/master/readme/main/check.png" height="22" title="Full Test Suite" align="absmiddle" />&nbsp; <strong>Fully Working Rails 5</strong> &nbsp;
+  <img src="raw/master/readme/check.png" height="22" title="New Controller" align="absmiddle" />&nbsp; <strong>EPIC Controller Code</strong> &nbsp;
+  <img src="raw/master/readme/check.png" height="22" title="New Middleware" align="absmiddle" />&nbsp; <strong>Middleware Powered (No Overhead)</strong> &nbsp;
+  <img src="raw/master/readme/check.png" height="22" title="Full Test Suite" align="absmiddle" />&nbsp; <strong>Fully Working Rails 5</strong> &nbsp;
 </p>
 ---
 
@@ -24,7 +24,7 @@ This will give your application the edge in the ever-evolving world of SAAS. Sta
 
 All you need is to install the gem (fully supported by [`RubyGems`](http://rubygems.org/richpeck/exception_handler)) and let it run. It catches exceptions raised by the `exceptions_app` middleware and uses its own 100% tested controller actions to generate custom error pages:
 
-| ![](raw/master/readme/main/branded/1.jpg)|![](raw/master/readme/main/branded/2.jpg)|
+| ![](raw/master/readme/branded/1.jpg)|![](raw/master/readme/branded/2.jpg)|
 | ------------- | ------------- |
 | **4xx Pages**  | **5xx Pages** |
 
@@ -34,7 +34,7 @@ These are the only [error pages](http://guides.rubyonrails.org/layouts_and_rende
 
 ---
 
-<p align="center"><img src="raw/master/readme/main/version.png" /></p>
+<p align="center"><img src="raw/master/readme/version.png" /></p>
 
 <p align="center">
   <a href="http://badge.fury.io/rb/exception_handler"><img src="https://badge.fury.io/rb/exception_handler.svg" align="absmiddle"></a>
