@@ -43,3 +43,5 @@ These are the only [error pages](http://guides.rubyonrails.org/layouts_and_rende
 ---
 
 The current stable of `ExceptionHandler` is **`0.6.5`**. This includes significant streamlining and several small feature updates / includes. More importantly, it's 100% **fully compatible with [Sprockets 4+](http://eileencodes.com/posts/the-sprockets-4-manifest/)** (`manifest.js`).
+
+Now you can use the world's most trusted exceptions handler gem for Ruby on Rails right from your system. It fully works with Rails 5 and is completely free.
