@@ -1,5 +1,11 @@
 ![Exception Handler 0.6.5](raw/master/readme/main/title.jpg)
 
+<p align="center">
+  <img src="readme/main/check_02.png" height="22" title="New Controller"           align="absmiddle" />&nbsp; <strong>New Controller</strong> &nbsp;
+  <img src="readme/main/check_02.png" height="22" title="New Middleware"           align="absmiddle" />&nbsp; <strong>New Middleware</strong> &nbsp;
+  <img src="readme/main/check_02.png" height="22" title="Full Test Suite"          align="absmiddle" />&nbsp; <strong>Full Test Suite</strong> &nbsp;
+  <img src="readme/main/check_02.png" height="22" title="Rails 4 & 5 Compatible"   align="absmiddle" />&nbsp; <strong>FULLY Rails 4 & 5 Compatible</strong> &nbsp;
+</p>
 ---
 
 Welcome to [`ExceptionHandler`](http://github.com/richpeck/exception_handler)!
