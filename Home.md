@@ -25,7 +25,7 @@ All you need is to install the gem (fully supported by [`RubyGems`](http://rubyg
 
 EH currently ships with two types of exception page; `4xx` & `5xx`.
 
-These are the only [error pages](http://guides.rubyonrails.org/layouts_and_rendering.html#the-status-option) worth considering in a production app. Custom exceptions will come in `0.7.0`. The current feature set is the following: ActiveRecord database saving, ActionMailer email, Complete backend overhaul, CSS breakdown for Sprockets 4+.
+These are the only [error pages](http://guides.rubyonrails.org/layouts_and_rendering.html#the-status-option) worth considering in a production app. Custom exceptions will come in `0.7.0`. The current feature set is the following: ActiveRecord database saving, ActionMailer email, Complete backend overhaul, CSS breakdown for `Sprockets 4+`.
 
 ---
 
@@ -35,7 +35,6 @@ These are the only [error pages](http://guides.rubyonrails.org/layouts_and_rende
   <a href="http://badge.fury.io/rb/exception_handler"><img src="https://badge.fury.io/rb/exception_handler.svg" align="absmiddle"></a>
   <a href="http://rubygems.org/richpeck/exception_handler"><img src="http://ruby-gem-downloads-badge.herokuapp.com/exception_handler/0.5.1?type=total" align="absmiddle" /></a>
   <a href="https://codeclimate.com/github/richpeck/exception_handler"><img src="https://codeclimate.com/github/richpeck/exception_handler/badges/gpa.svg" align="absmiddle"/></a>
-  <a href="https://gemnasium.com/richpeck/exception_handler"><img src="https://gemnasium.com/richpeck/exception_handler.svg" align="absmiddle"></a>
   <a href='https://coveralls.io/github/richpeck/exception_handler?branch=master'><img src='https://coveralls.io/repos/github/richpeck/exception_handler/badge.svg?branch=master' alt='Coverage Status' align="absmiddle" /></a>
   <a href="https://travis-ci.org/richpeck/exception_handler"><img src="https://travis-ci.org/richpeck/exception_handler.svg?branch=master" align="absmiddle"></a>
 </p>
@@ -44,4 +43,4 @@ These are the only [error pages](http://guides.rubyonrails.org/layouts_and_rende
 
 The current stable of `ExceptionHandler` is **`0.6.5`**. This includes significant streamlining and several small feature updates / includes. More importantly, it's 100% **fully compatible with [Sprockets 4+](http://eileencodes.com/posts/the-sprockets-4-manifest/)** (`manifest.js`).
 
-Now you can use the world's most trusted exceptions handler gem for Ruby on Rails right from your system. It fully works with Rails 5 and is completely free.
+Now you can use the world's most trusted exceptions handler gem for Ruby on Rails right from your desktop. It fully works with Rails 5 and is completely free. All you need to do is add to your `Gemfile` and it will manage your exceptions with a DRY & robust system. 100% working in Rails 5.
