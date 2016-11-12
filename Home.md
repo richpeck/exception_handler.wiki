@@ -3,4 +3,4 @@ Welcome to [ExceptionHandler](http://github.com/richpeck/exception_handler). Her
 1. Setup
 2. Email Setup
 3. Database
-4. 
+4. How it works
