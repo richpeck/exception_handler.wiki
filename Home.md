@@ -1,3 +1,5 @@
+![Exception Handler 0.6.5](../../readme/main/title.jpg)
+
 Welcome to [ExceptionHandler](http://github.com/richpeck/exception_handler). Here, you can see specific tutorials for its various features. Whilst it has the simplest install possible, there are also some ways to customize:
 
 1. [Setup](https://github.com/richpeck/exception_handler/wiki/1-Setup)
