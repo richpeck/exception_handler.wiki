@@ -27,10 +27,9 @@ EH currently ships with two types of exception page; `4xx` & `5xx`.
 
 These are the only [error pages](http://guides.rubyonrails.org/layouts_and_rendering.html#the-status-option) worth considering in a production app. Custom exceptions will come in `0.7.0`. The current feature set is the following: ActiveRecord database saving, ActionMailer email, Complete backend overhaul, CSS breakdown for Sprockets 4+.
 
+---
 
 <p align="center"><img src="raw/master/readme/main/version.png" /></p>
-
----
 
 <p align="center">
   <a href="http://badge.fury.io/rb/exception_handler"><img src="https://badge.fury.io/rb/exception_handler.svg" align="absmiddle"></a>
