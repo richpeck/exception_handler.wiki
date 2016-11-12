@@ -19,7 +19,9 @@ This will give your application the edge in the ever-evolving world of SAAS. Sta
 
 All you need is to install the gem (fully supported by RubyGems) and let it run. It catches exceptions raised by the `exceptions_app` middleware and uses its own 100% tested controller actions to generate custom error pages:
 
-[[ error pages ]] 
+|       e        |            e   |
+| ------------- | ------------- |
+| 4xx Pages  | 5xx Pages |
 
 EH currently ships with two types of exception page; `4xx` & `5xx`.
 
