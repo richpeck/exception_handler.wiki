@@ -1,9 +1,9 @@
 ![Exception Handler 0.6.5](raw/master/readme/main/title.jpg)
 
 <p align="center">
-  <img src="raw/master/readme/main/check_02.png" height="22" title="New Controller"           align="absmiddle" />&nbsp; <strong>New Controller</strong> &nbsp;
-  <img src="raw/master/readme/main/check_02.png" height="22" title="New Middleware"           align="absmiddle" />&nbsp; <strong>Middleware Powered (No Overhead)</strong> &nbsp;
-  <img src="raw/master/readme/main/check_02.png" height="22" title="Full Test Suite"          align="absmiddle" />&nbsp; <strong>Full Test Suite</strong> &nbsp;
+  <img src="raw/master/readme/main/check.png" height="22" title="New Controller" align="absmiddle" />&nbsp; <strong>EPIC Controller Code</strong> &nbsp;
+  <img src="raw/master/readme/main/check.png" height="22" title="New Middleware" align="absmiddle" />&nbsp; <strong>Middleware Powered (No Overhead)</strong> &nbsp;
+  <img src="raw/master/readme/main/check.png" height="22" title="Full Test Suite" align="absmiddle" />&nbsp; <strong>Fully Working Rails 4 + 5</strong> &nbsp;
 </p>
 ---
 
