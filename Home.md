@@ -15,8 +15,10 @@ There are already thousands of people using `ExceptionHandler` to improve their 
 
 This will give your application the edge in the ever-evolving world of SAAS. Standard Rails "exception" pages in production are dire. Even Rails 5 did not improve things - only ExceptionHandler can change your Rails error pages in production.
 
-All you need is to install the gem (fully supported by RubyGems) and let it run. It catches exceptions raised by the `exceptions_app` middleware and uses its own 100% tested controller actions to generate custom error pages. 
+All you need is to install the gem (fully supported by RubyGems) and let it run. It catches exceptions raised by the `exceptions_app` middleware and uses its own 100% tested controller actions to generate custom error pages:
+
+[[ error pages ]] 
 
 EH currently ships with two types of exception page; `4xx` & `5xx`.
 
-These are the only error codes worth considering in a production app. Custom exceptions support will come in `0.7.0`
+These are the only [error pages](http://guides.rubyonrails.org/layouts_and_rendering.html#the-status-option) worth considering in a production app. Custom exception support will come in `0.7.0`.
