@@ -1,3 +1,5 @@
+![](raw/master/readme/main/middleware.jpg)
+
 `Exception Handler` is the most popular Rails **custom error pages** gem.
 
 With over 150,000 installs over the past 3 years, it has quickly become the favorite exception management system for Rails. There is no gem as simple, or better equipped.
