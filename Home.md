@@ -27,4 +27,4 @@ These are the only [error pages](http://guides.rubyonrails.org/layouts_and_rende
 
 <p align="center"><img src="raw/master/readme/main/version.png" /></p>
 
-The current stable of `ExceptionHandler` is **`0.6.5`**. This includes significant streamlining and several small feature updates / includes. More importantly, it's 100% **fully compatible with Sprockets 4+** (`manifest.js`).
+The current stable of `ExceptionHandler` is **`0.6.5`**. This includes significant streamlining and several small feature updates / includes. More importantly, it's 100% **fully compatible with [Sprockets 4+](http://eileencodes.com/posts/the-sprockets-4-manifest/)** (`manifest.js`).
