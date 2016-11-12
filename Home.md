@@ -40,4 +40,6 @@ These are the only [error pages](http://guides.rubyonrails.org/layouts_and_rende
   <a href="https://travis-ci.org/richpeck/exception_handler"><img src="https://travis-ci.org/richpeck/exception_handler.svg?branch=master" align="absmiddle"></a>
 </p>
 
+---
+
 The current stable of `ExceptionHandler` is **`0.6.5`**. This includes significant streamlining and several small feature updates / includes. More importantly, it's 100% **fully compatible with [Sprockets 4+](http://eileencodes.com/posts/the-sprockets-4-manifest/)** (`manifest.js`).
