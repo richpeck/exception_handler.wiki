@@ -1,4 +1,4 @@
-![](raw/master/readme/main/middleware.jpg)
+![](raw/master/readme/middleware.jpg)
 
 `Exception Handler` is the most popular Rails **custom error pages** gem.
 
