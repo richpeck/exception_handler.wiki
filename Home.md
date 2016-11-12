@@ -12,7 +12,7 @@ Welcome to [`ExceptionHandler`](http://github.com/richpeck/exception_handler)!
 Here, you can see specific tutorials for its various features. Whilst it has the simplest install possible, there are also some ways to customize:
 
 → [**Setup**](1-Setup) <br />
-→ [**Email Setup**](2-Email-Setup) <br />
+→ [**Email Setup**](2-Email) <br />
 → [**Database**](3-Database) <br />
 → [**How it works**](4-How-it-works)
 
