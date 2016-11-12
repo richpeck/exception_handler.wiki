@@ -23,4 +23,4 @@ All you need is to install the gem (fully supported by RubyGems) and let it run.
 
 EH currently ships with two types of exception page; `4xx` & `5xx`.
 
-These are the only [error pages](http://guides.rubyonrails.org/layouts_and_rendering.html#the-status-option) worth considering in a production app. Custom exception support will come in `0.7.0`.
+These are the only [error pages](http://guides.rubyonrails.org/layouts_and_rendering.html#the-status-option) worth considering in a production app. Custom exceptions will come in `0.7.0`.
