@@ -6,4 +6,4 @@ Its famous single-click install transforms your Rails exception pages into brand
 
 Almost all of its extensive features are fully customizable, giving you complete autonomy over how your exception pages are shown. Furthermore, the simple structure gives everyone of all experience the chance to fully customize their exceptions as they want.
 
-You can install [ExceptionHandler](http://www.github.com/richpeck/exception_handler) today by adding it to your Gemfile. It is fully supported by RubyGems and completely free.
+You can install [`ExceptionHandler`](http://www.github.com/richpeck/exception_handler) today by adding it to your Gemfile. It is fully supported by RubyGems and completely free.
