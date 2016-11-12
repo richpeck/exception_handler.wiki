@@ -19,7 +19,7 @@ This will give your application the edge in the ever-evolving world of SAAS. Sta
 
 All you need is to install the gem (fully supported by RubyGems) and let it run. It catches exceptions raised by the `exceptions_app` middleware and uses its own 100% tested controller actions to generate custom error pages:
 
-|       e        |            e   |
+| ![](raw/master/readme/main/branded/1.jpg)|![](raw/master/readme/main/branded/2.jpg)|
 | ------------- | ------------- |
 | 4xx Pages  | 5xx Pages |
 
@@ -27,6 +27,16 @@ EH currently ships with two types of exception page; `4xx` & `5xx`.
 
 These are the only [error pages](http://guides.rubyonrails.org/layouts_and_rendering.html#the-status-option) worth considering in a production app. Custom exceptions will come in `0.7.0`. The current feature set is the following: ActiveRecord database saving, ActionMailer email, Complete backend overhaul, CSS breakdown for Sprockets 4+.
 
+---
+
 <p align="center"><img src="raw/master/readme/main/version.png" /></p>
+
+<p align="center">
+  <a href="http://badge.fury.io/rb/exception_handler"><img src="https://badge.fury.io/rb/exception_handler.svg"></a>
+  <a href="https://codeclimate.com/github/richpeck/exception_handler"><img src="https://codeclimate.com/github/richpeck/exception_handler/badges/gpa.svg" /></a>
+  <a href="https://gemnasium.com/richpeck/exception_handler"><img src="https://gemnasium.com/richpeck/exception_handler.svg"></a>
+  <a href='https://coveralls.io/github/richpeck/exception_handler?branch=master'><img src='https://coveralls.io/repos/github/richpeck/exception_handler/badge.svg?branch=master' alt='Coverage Status' /></a>
+  <a href="https://travis-ci.org/richpeck/exception_handler"><img src="https://travis-ci.org/richpeck/exception_handler.svg?branch=master"></a>
+</p>
 
 The current stable of `ExceptionHandler` is **`0.6.5`**. This includes significant streamlining and several small feature updates / includes. More importantly, it's 100% **fully compatible with [Sprockets 4+](http://eileencodes.com/posts/the-sprockets-4-manifest/)** (`manifest.js`).
